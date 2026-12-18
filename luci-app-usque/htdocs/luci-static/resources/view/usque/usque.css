@@ -103,6 +103,8 @@
 /* ---------- 页头 ---------- */
 
 .usque-app .usque-header {
+	float: none;
+	width: auto;
 	display: flex;
 	justify-content: flex-start;
 	align-items: center;
@@ -668,6 +670,7 @@
 
 .usque-grid {
 	display: grid;
+	grid-template-columns: minmax(0, 1fr);
 	gap: 13px;
 }
 

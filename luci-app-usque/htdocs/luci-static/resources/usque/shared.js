@@ -108,7 +108,7 @@ function page(version, body) {
 			rel: 'stylesheet',
 			href: L.resource('view/usque/usque.css') + '?v=' + encodeURIComponent(version || 'development')
 		}),
-		E('header', { class: 'usque-header' }, [
+		E('div', { class: 'usque-header' }, [
 			E('img', { src: '/luci-static/usque/logo.svg', width: '28', height: '28', alt: '' }),
 			E('h2', {}, 'Usque')
 		]),
