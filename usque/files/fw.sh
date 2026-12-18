@@ -22,7 +22,7 @@ OWNER=/etc/usque/firewall-owner
 umask 077
 mkdir -p /var/lock /etc/usque
 exec 8> /var/lock/usque-fw.lock
-flock -w 10 8 || exit 1
+flock_wait 8 || exit 1
 route_lock=0
 release_route_lock() {
 	if [ "$route_lock" = 1 ]; then

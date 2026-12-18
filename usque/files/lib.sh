@@ -78,10 +78,20 @@ valid_bind() {
 	echo "$1" | grep -q ':'
 }
 
+# BusyBox flock has no -w; retry -n for about 10 seconds instead.
+flock_wait() {
+	local n=0
+	while ! flock -n "$1"; do
+		n=$((n + 1))
+		[ "$n" -lt 10 ] || return 1
+		sleep 1
+	done
+}
+
 acquire_lock() {
 	mkdir -p /var/lock
 	exec 9> "$USQUE_LOCK"
-	flock -w 10 9 || {
+	flock_wait 9 || {
 		echo "usque: route lock busy" >&2
 		exit 1
 	}
