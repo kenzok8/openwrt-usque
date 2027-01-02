@@ -12,6 +12,7 @@
 <a href="https://github.com/kenzok8/openwrt-usque/issues?q=is%3Aissue+is%3Aclosed"><img alt="Closed issues" src="https://img.shields.io/github/issues-closed/kenzok8/openwrt-usque"></a>
 <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-GPL--3.0--only-536659"></a>
 <a href="actions/workflows/build.yml"><img alt="Build" src="https://github.com/kenzok8/openwrt-usque/actions/workflows/build.yml/badge.svg"></a>
+<a href="https://t.me/kenzok8_op"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%E4%BA%A4%E6%B5%81%E7%BE%A4-26A5E4?logo=telegram&logoColor=white"></a>
 </p>
 
 [Usque](https://github.com/Diniboy1123/usque) 通过 MASQUE 连接 Cloudflare WARP。本项目提供 OpenWrt 软件包、原生 LuCI 控制台、账号管理和 TUN 路由管理，上游核心保持 `v5.0.0`，不修改核心代码。
